@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jeffs Photography is a premium photography and videography portfolio capturing weddings, portraits, events, fashion, nature, and commercial stories." />
+  <meta name="keywords" content="Jeffs Photography, photography portfolio, wedding photography, portrait photography, videography, event coverage" />
+  <meta name="author" content="Jeffs Photography" />
+  <meta property="og:title" content="Jeffs Photography | Timeless Photography & Videography" />
+  <meta property="og:description" content="Capturing stories through timeless photography." />
+  <meta property="og:type" content="website" />
+  <title>Jeffs Photography | Cinematic Photography Portfolio</title>
+
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://images.ctfassets.net" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#050505',
+            charcoal: '#101010',
+            smoke: '#d9d4ca',
+            gold: '#d9a441',
+            ember: '#e75f2b'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Playfair Display', 'Georgia', 'serif']
+          },
+          boxShadow: {
+            glow: '0 24px 80px rgba(217,164,65,.18)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-ink text-white antialiased selection:bg-gold selection:text-black">
+  <div id="preloader" class="fixed inset-0 z-[100] grid place-items-center bg-ink">
+    <div class="text-center">
+      <div class="mx-auto mb-5 h-12 w-12 rounded-full border-2 border-white/15 border-t-gold animate-spin"></div>
+      <p class="text-xs uppercase tracking-[.5em] text-white/60">Jeffs Photography</p>
+    </div>
+  </div>
+
+  <header id="site-header" class="fixed left-0 right-0 top-0 z-50 transition-all duration-300">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 md:px-8" aria-label="Primary navigation">
+      <a href="#home" class="group flex items-center gap-3" aria-label="Jeffs Photography home">
+        <span class="grid h-10 w-10 place-items-center rounded-full border border-white/20 bg-white/10 text-sm font-black text-gold backdrop-blur">JP</span>
+        <span class="text-sm font-extrabold uppercase tracking-[.28em]">Jeffs<br><span class="text-gold">Photography</span></span>
+      </a>
+
+      <button id="menu-toggle" class="grid h-11 w-11 place-items-center rounded-full border border-white/15 bg-white/10 text-white backdrop-blur md:hidden" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <div id="nav-menu" class="nav-menu hidden items-center gap-8 text-xs font-bold uppercase tracking-[.22em] text-white/75 md:flex">
+        <a class="nav-link hover:text-gold" href="#home">Home</a>
+        <a class="nav-link hover:text-gold" href="#about">About</a>
+        <a class="nav-link hover:text-gold" href="#portfolio">Portfolio</a>
+        <a class="nav-link hover:text-gold" href="#services">Services</a>
+        <a class="nav-link hover:text-gold" href="#testimonials">Testimonials</a>
+        <a class="nav-link hover:text-gold" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="relative min-h-screen overflow-hidden">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=82')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1800&q=82')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=82')"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-black via-black/65 to-black/20"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(217,164,65,.18),transparent_28%)]"></div>
+
+      <div class="relative z-10 mx-auto flex min-h-screen max-w-7xl items-center px-5 py-28 md:px-8">
+        <div class="max-w-4xl reveal">
+          <p class="mb-5 text-xs font-bold uppercase tracking-[.65em] text-gold">Hello, we are</p>
+          <h1 class="hero-title max-w-5xl font-black leading-[.92] tracking-tight text-white">
+            Jeffs Photography
+          </h1>
+          <p class="mt-7 max-w-2xl text-lg text-white/80 sm:text-2xl">
+            <span id="typed-text">Capturing stories through timeless photography.</span><span class="typing-caret">|</span>
+          </p>
+          <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+            <a href="#portfolio" class="inline-flex items-center justify-center rounded-full bg-gold px-7 py-4 text-sm font-black uppercase tracking-[.18em] text-black transition hover:-translate-y-1 hover:bg-white">
+              View Portfolio
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 px-7 py-4 text-sm font-black uppercase tracking-[.18em] text-white backdrop-blur transition hover:-translate-y-1 hover:border-gold hover:text-gold">
+              Book a Session
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute bottom-8 left-1/2 z-10 hidden -translate-x-1/2 items-center gap-3 text-xs uppercase tracking-[.35em] text-white/50 md:flex">
+        <span class="h-px w-16 bg-white/30"></span> Scroll <span class="h-px w-16 bg-white/30"></span>
+      </div>
+    </section>
+
+    <section id="about" class="bg-white px-5 py-24 text-black md:px-8 lg:py-32">
+      <div class="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
+        <div class="reveal relative overflow-hidden rounded-sm">
+          <img loading="lazy" class="h-[520px] w-full object-cover" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80" alt="Professional camera in a photographer studio" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+        </div>
+        <div class="reveal">
+          <p class="mb-4 text-xs font-black uppercase tracking-[.45em] text-ember">About Us</p>
+          <h2 class="text-4xl font-black tracking-tight sm:text-6xl">Images with emotion, stories with soul.</h2>
+          <p class="mt-7 max-w-2xl text-lg leading-8 text-black/65">
+            Jeffs Photography creates cinematic photography and videography for people, brands, and moments that deserve to be remembered with depth. Every frame is shaped around light, emotion, composition, and the quiet details that make a story feel alive.
+          </p>
+          <p class="mt-5 max-w-2xl leading-8 text-black/60">
+            From intimate weddings to bold commercial campaigns, our approach blends editorial polish with honest storytelling so the final work feels refined, personal, and timeless.
+          </p>
+
+          <div class="mt-10 grid gap-5 sm:grid-cols-3">
+            <div class="border-l-2 border-gold pl-5">
+              <strong class="counter text-4xl font-black" data-target="10">0</strong><span class="text-4xl font-black">+</span>
+              <p class="mt-2 text-sm font-bold uppercase tracking-[.18em] text-black/50">Years Experience</p>
+            </div>
+            <div class="border-l-2 border-gold pl-5">
+              <strong class="counter text-4xl font-black" data-target="850">0</strong><span class="text-4xl font-black">+</span>
+              <p class="mt-2 text-sm font-bold uppercase tracking-[.18em] text-black/50">Projects Completed</p>
+            </div>
+            <div class="border-l-2 border-gold pl-5">
+              <strong class="counter text-4xl font-black" data-target="600">0</strong><span class="text-4xl font-black">+</span>
+              <p class="mt-2 text-sm font-bold uppercase tracking-[.18em] text-black/50">Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-charcoal px-5 py-24 md:px-8 lg:py-32">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <p class="mb-4 text-xs font-black uppercase tracking-[.45em] text-gold">Services</p>
+            <h2 class="text-4xl font-black tracking-tight sm:text-6xl">Crafted for every story.</h2>
+          </div>
+          <p class="max-w-xl text-white/60">Photography, motion, and post-production shaped with a cinematic eye and a disciplined creative process.</p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="service-card reveal" style="--bg:url('https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=80')">
+            <span class="service-icon">&starf;</span><h3>Wedding Photography</h3><p>Elegant coverage of ceremonies, portraits, receptions, and intimate in-between moments.</p>
+          </article>
+          <article class="service-card reveal" style="--bg:url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80')">
+            <span class="service-icon">&cir;</span><h3>Portrait Photography</h3><p>Editorial portraits for individuals, creatives, teams, families, and personal brands.</p>
+          </article>
+          <article class="service-card reveal" style="--bg:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80')">
+            <span class="service-icon">&loz;</span><h3>Event Coverage</h3><p>Documentary-style coverage for launches, private celebrations, conferences, and culture moments.</p>
+          </article>
+          <article class="service-card reveal" style="--bg:url('https://images.unsplash.com/photo-1526948128573-703ee1aeb6fa?auto=format&fit=crop&w=900&q=80')">
+            <span class="service-icon">&diams;</span><h3>Commercial Photography</h3><p>Clean, premium visuals for campaigns, products, hospitality, food, fashion, and lifestyle brands.</p>
+          </article>
+          <article class="service-card reveal" style="--bg:url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80')">
+            <span class="service-icon">&blacktriangleright;</span><h3>Videography</h3><p>Cinematic films, teasers, reels, and brand stories with strong pacing and atmosphere.</p>
+          </article>
+          <article class="service-card reveal" style="--bg:url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80')">
+            <span class="service-icon">&lowast;</span><h3>Editing &amp; Retouching</h3><p>Color grading, skin retouching, culling, visual consistency, and polished final delivery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="bg-smoke px-5 py-24 text-black md:px-8 lg:py-32">
+      <div class="mx-auto max-w-7xl">
+        <div class="reveal mb-12 flex flex-col justify-between gap-7 lg:flex-row lg:items-end">
+          <div>
+            <p class="mb-4 text-xs font-black uppercase tracking-[.45em] text-ember">Portfolio</p>
+            <h2 class="text-4xl font-black tracking-tight sm:text-6xl">Selected frames.</h2>
+          </div>
+          <div class="flex flex-wrap gap-3" aria-label="Portfolio filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="weddings">Weddings</button>
+            <button class="filter-btn" data-filter="portraits">Portraits</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="events">Events</button>
+            <button class="filter-btn" data-filter="fashion">Fashion</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-item reveal tall" data-category="weddings" data-title="Golden Vows" data-src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=78" alt="Wedding couple celebrating outdoors" /><span>Golden Vows</span>
+          </article>
+          <article class="portfolio-item reveal" data-category="portraits" data-title="Quiet Confidence" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=78" alt="Cinematic male portrait" /><span>Quiet Confidence</span>
+          </article>
+          <article class="portfolio-item reveal wide" data-category="nature" data-title="Wild Horizon" data-src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=78" alt="Dramatic mountain nature landscape" /><span>Wild Horizon</span>
+          </article>
+          <article class="portfolio-item reveal" data-category="events" data-title="After Dark" data-src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=78" alt="Concert crowd with stage lights" /><span>After Dark</span>
+          </article>
+          <article class="portfolio-item reveal tall" data-category="fashion" data-title="Editorial Heat" data-src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=78" alt="Fashion editorial portrait" /><span>Editorial Heat</span>
+          </article>
+          <article class="portfolio-item reveal" data-category="weddings" data-title="First Dance" data-src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=78" alt="Wedding first dance reception" /><span>First Dance</span>
+          </article>
+          <article class="portfolio-item reveal" data-category="portraits" data-title="Studio Light" data-src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=78" alt="Studio portrait of woman" /><span>Studio Light</span>
+          </article>
+          <article class="portfolio-item reveal wide" data-category="events" data-title="Launch Night" data-src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=1400&q=82">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=78" alt="Elegant event dinner" /><span>Launch Night</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="bg-ink px-5 py-24 md:px-8 lg:py-32">
+      <div class="mx-auto max-w-5xl text-center">
+        <p class="reveal mb-4 text-xs font-black uppercase tracking-[.45em] text-gold">Testimonials</p>
+        <h2 class="reveal text-4xl font-black tracking-tight sm:text-6xl">Trusted by beautiful stories.</h2>
+        <div class="testimonial-shell reveal mt-12 overflow-hidden">
+          <div id="testimonial-track" class="flex transition-transform duration-700 ease-out">
+            <article class="testimonial-card">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=80" alt="Client Amina Stone" />
+              <p>&ldquo;Jeff has a rare eye for emotion. Our wedding gallery felt cinematic, intimate, and completely us.&rdquo;</p>
+              <h3>Amina Stone</h3><span>Wedding Client</span>
+            </article>
+            <article class="testimonial-card">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=80" alt="Client Marcus Lee" />
+              <p>&ldquo;The brand campaign looked polished without feeling cold. Every frame had atmosphere and intention.&rdquo;</p>
+              <h3>Marcus Lee</h3><span>Creative Director</span>
+            </article>
+            <article class="testimonial-card">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=240&q=80" alt="Client Nia Carter" />
+              <p>&ldquo;Fast, calm, prepared, and wildly talented. Our event photos carried the energy of the whole night.&rdquo;</p>
+              <h3>Nia Carter</h3><span>Event Producer</span>
+            </article>
+          </div>
+        </div>
+        <div id="testimonial-dots" class="mt-8 flex justify-center gap-3" aria-label="Testimonial controls"></div>
+      </div>
+    </section>
+
+    <section class="bg-white px-5 py-20 text-black md:px-8">
+      <div class="mx-auto grid max-w-7xl gap-6 md:grid-cols-4">
+        <div class="stat reveal"><strong class="counter" data-target="500">0</strong><span>+</span><p>Photoshoots</p></div>
+        <div class="stat reveal"><strong class="counter" data-target="120">0</strong><span>+</span><p>Weddings</p></div>
+        <div class="stat reveal"><strong class="counter" data-target="50">0</strong><span>+</span><p>Brands Worked With</p></div>
+        <div class="stat reveal"><strong class="counter" data-target="10">0</strong><span>+</span><p>Years Experience</p></div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden px-5 py-28 md:px-8 lg:py-40">
+      <img loading="lazy" class="absolute inset-0 h-full w-full object-cover" src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=1800&q=82" alt="Cinematic wedding celebration" />
+      <div class="absolute inset-0 bg-black/70"></div>
+      <div class="relative z-10 mx-auto max-w-4xl text-center reveal">
+        <p class="mb-4 text-xs font-black uppercase tracking-[.45em] text-gold">Book the date</p>
+          <h2 class="text-4xl font-black tracking-tight sm:text-6xl">Let's create unforgettable memories together.</h2>
+        <a href="#contact" class="mt-9 inline-flex rounded-full bg-gold px-8 py-4 text-sm font-black uppercase tracking-[.2em] text-black transition hover:-translate-y-1 hover:bg-white">Book Now</a>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-smoke px-5 py-24 text-black md:px-8 lg:py-32">
+      <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1fr_.85fr]">
+        <div class="reveal">
+          <p class="mb-4 text-xs font-black uppercase tracking-[.45em] text-ember">Contact</p>
+          <h2 class="text-4xl font-black tracking-tight sm:text-6xl">Tell us what you're creating.</h2>
+          <form class="mt-10 grid gap-5" aria-label="Contact form">
+            <div class="grid gap-5 md:grid-cols-2">
+              <input required type="text" name="name" placeholder="Name" class="form-field" />
+              <input required type="email" name="email" placeholder="Email" class="form-field" />
+            </div>
+            <input type="tel" name="phone" placeholder="Phone" class="form-field" />
+            <textarea required name="message" rows="6" placeholder="Project details" class="form-field"></textarea>
+            <button type="submit" class="w-full rounded-full bg-black px-8 py-4 text-sm font-black uppercase tracking-[.2em] text-white transition hover:-translate-y-1 hover:bg-gold hover:text-black md:w-max">Send Message</button>
+          </form>
+        </div>
+
+        <aside class="reveal space-y-6">
+          <div class="contact-card">
+            <p>Email</p><a href="mailto:hello@jeffsphotography.com">hello@jeffsphotography.com</a>
+          </div>
+          <div class="contact-card">
+            <p>Phone</p><a href="tel:+15550192684">+1 (555) 019-2684</a>
+          </div>
+          <div class="contact-card">
+            <p>Location</p><span>Nairobi, Kenya / Available worldwide</span>
+          </div>
+          <div class="contact-card">
+            <p>Social</p>
+            <div class="flex gap-3">
+              <a aria-label="Instagram" href="#" class="social-link">IG</a>
+              <a aria-label="Facebook" href="#" class="social-link">FB</a>
+              <a aria-label="YouTube" href="#" class="social-link">YT</a>
+              <a aria-label="TikTok" href="#" class="social-link">TT</a>
+            </div>
+          </div>
+          <div class="map-placeholder">
+            <span>Google Maps Placeholder</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black px-5 py-12 md:px-8">
+    <div class="mx-auto grid max-w-7xl gap-10 border-b border-white/10 pb-10 md:grid-cols-3">
+      <div>
+        <h2 class="text-xl font-black">Jeffs <span class="text-gold">Photography</span></h2>
+        <p class="mt-4 max-w-sm text-sm leading-7 text-white/50">Premium photography and videography for timeless stories, editorial portraits, events, and commercial campaigns.</p>
+      </div>
+      <div>
+        <h3 class="mb-4 text-sm font-black uppercase tracking-[.25em] text-white/70">Quick Links</h3>
+        <div class="grid gap-3 text-sm text-white/50">
+          <a href="#about" class="hover:text-gold">About</a><a href="#portfolio" class="hover:text-gold">Portfolio</a><a href="#services" class="hover:text-gold">Services</a><a href="#contact" class="hover:text-gold">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="mb-4 text-sm font-black uppercase tracking-[.25em] text-white/70">Follow</h3>
+        <div class="flex gap-3">
+          <a aria-label="Instagram" href="#" class="social-link">IG</a>
+          <a aria-label="Facebook" href="#" class="social-link">FB</a>
+          <a aria-label="YouTube" href="#" class="social-link">YT</a>
+        </div>
+      </div>
+    </div>
+    <p class="mx-auto mt-8 max-w-7xl text-sm text-white/45">&copy; 2026 Jeffs Photography. All Rights Reserved.</p>
+  </footer>
+
+  <button id="back-to-top" class="fixed bottom-6 right-6 z-40 grid h-12 w-12 translate-y-6 place-items-center rounded-full bg-gold text-xl font-black text-black opacity-0 shadow-glow transition" aria-label="Back to top">&uarr;</button>
+
+  <div id="lightbox" class="fixed inset-0 z-[80] hidden items-center justify-center bg-black/90 p-5">
+    <button id="lightbox-close" class="absolute right-5 top-5 grid h-12 w-12 place-items-center rounded-full border border-white/20 text-2xl text-white transition hover:bg-white hover:text-black" aria-label="Close lightbox">&times;</button>
+    <figure class="max-w-5xl">
+      <img id="lightbox-img" class="max-h-[80vh] w-full object-contain" src="" alt="" />
+      <figcaption id="lightbox-caption" class="mt-4 text-center text-sm font-bold uppercase tracking-[.25em] text-white/70"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
